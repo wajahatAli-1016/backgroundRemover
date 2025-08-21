@@ -1,0 +1,16 @@
+.container{
+  background-color: black;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.button{
+  padding: 20px;
+  background-color: green;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
